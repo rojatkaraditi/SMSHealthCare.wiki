@@ -31,7 +31,7 @@ A screenshot indicating the message from the server if the user hits on a differ
 
 ### `Design`
 
-<img src="https://github.com/rojatkaraditi/SMSHealthCare/blob/master/Images/authentication.png" alt="Scoreboard Page" width="800" height="600">
+<img src="https://github.com/rojatkaraditi/SMSHealthCare/blob/master/Images/usersportal.png" alt="Scoreboard Page" width="800" height="600">
 
 As shown in the above screenshot, the scoreboard page has a table which has pagination and the search feature enabled.
 
@@ -55,7 +55,7 @@ The above screenshot shows the token is saved in the form of a cookie which is u
 
 ### `Token Expiry`
 
-<img src="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/Cookie.png" alt="Cookie" width="800" height="600">
+<img src="https://github.com/rojatkaraditi/PosterExamination/blob/master/Images/TokenExpiry.png" alt="Cookie" width="800" height="600">
 
 The above screenshot shows the alert message that comes from the server when the token is expired.
 
